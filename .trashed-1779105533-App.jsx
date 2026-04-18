@@ -6,7 +6,7 @@ export default function App(){
   const [password,setPassword]=useState("");
   const [token,setToken]=useState("");
 
-  const API = "https://your-backend-url.com";
+  const API = "backend-production-2e8b.up.railway.app";
 
   const login = async ()=>{
     const res = await fetch(API+"/login",{
